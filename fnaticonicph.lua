@@ -620,7 +620,6 @@ local ancientJungleRockSwitch = farming:AddSwitch("Jungle Rock", function(bool)
 end)
 
 local teleport = window:AddTab("Teleport")
-Teleport:Addlabel("Choose Your Teletransporte")
 
 teleport:AddButton("Spawn", function()
     local player = game.Players.LocalPlayer
